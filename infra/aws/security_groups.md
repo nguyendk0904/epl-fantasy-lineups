@@ -2,7 +2,7 @@
 
 > **Task:** `P2-Q02` *(Level 4 — Critical)* · **Owner:** Quang (DevOps) · **Branch:** `feature/P2-Q02-rds-security-group`
 > **Files:** `infra/aws/security_groups.md` (runbook này) + `infra/aws/rds_sg_policy.json` (payload least-privilege = nguồn sự thật máy đọc được)
-> **Nguồn chuẩn:** [`PROJECT_SSOT`](../../docs/PROJECT_SSOT.md) · [`TODO`](../../docs/TODO.md) · [`AI_GUIDELINES`](../../docs/AI_GUIDELINES.md) · [`rds_setup.md`](rds_setup.md) (P2-Q01)
+> **Nguồn chuẩn:** [`PROJECT_SSOT`](../../docs/PROJECT_SSOT.md) · [`rds_setup.md`](rds_setup.md) (P2-Q01)
 >
 > **Mục tiêu:** PostgreSQL `5432` của `fpl-fantasy-db` chỉ mở cho **IP `/32` của nhóm dev** và **SG của Backend**. **Không tồn tại `0.0.0.0/0` hay `::/0`** — IP lạ bị **DROP tại SG**, client chỉ thấy `Connection timed out`.
 >
@@ -483,7 +483,7 @@ aws ce get-cost-and-usage --time-period Start=$(date -u +%Y-%m-01),End=$(date -u
 | IaC tạo RDS + SG shell | [`terraform_rds.tf`](terraform_rds.tf) |
 | Runbook RDS (`P2-Q01`) | [`rds_setup.md`](rds_setup.md) |
 | Budget guard (`P2-Q03`) | [`budget_alert_setup.md`](budget_alert_setup.md) |
-| Trạng thái task | [`docs/TODO.md`](../../docs/TODO.md) — mục `P2-Q02` |
+| Trạng thái task | tài liệu nội bộ — mục `P2-Q02` |
 | AWS docs | VPC security groups · RDS security groups · `authorize-security-group-ingress` |
 | RFC 5737 (dải IP tài liệu) | <https://datatracker.ietf.org/doc/html/rfc5737> |
 

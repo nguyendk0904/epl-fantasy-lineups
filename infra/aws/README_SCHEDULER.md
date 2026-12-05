@@ -2,8 +2,8 @@
 
 > **Task:** `P4-Q01` *(Level 3 — nhưng là hạ tầng AWS nên thẩm định theo chuẩn Level 4 của `AI_GUIDELINES.md`)* · **Owner:** Quang (DevOps & AWS Lead) · **Branch:** `feature/P4-Q01-eventbridge-scheduler`
 > **Files:** `infra/aws/eventbridge_schedules.tf` (IaC) + `infra/aws/README_SCHEDULER.md` (tài liệu này)
-> **Phụ thuộc:** `P4-NH01` ✅ · `P4-NH02` ✅ *(đã tick `[x]` trong [`docs/TODO.md`](../../docs/TODO.md) — code/test local xong; chưa nghiệm thu PostgreSQL/RDS/cloud)*
-> **Nguồn chuẩn:** [`PROJECT_SSOT`](../../docs/PROJECT_SSOT.md) · [`ROADMAP`](../../docs/PROJECT_ROADMAP.md) · [`TODO`](../../docs/TODO.md) · [`AI_GUIDELINES`](../../docs/AI_GUIDELINES.md)
+> **Phụ thuộc:** `P4-NH01` ✅ · `P4-NH02` ✅ *(đã tick `[x]` trong tài liệu nội bộ — code/test local xong; chưa nghiệm thu PostgreSQL/RDS/cloud)*
+> **Nguồn chuẩn:** [`PROJECT_SSOT`](../../docs/PROJECT_SSOT.md)
 >
 > **🚦 Trạng thái 23/11/2026:** ✅ IaC viết xong · ✅ `terraform fmt` · ✅ `terraform validate` · ✅ `terraform plan` (dry-run) = `5 to add, 0 to change, 0 to destroy` · ⏳ **CHƯA `terraform apply`** — chờ Dev + Tech Lead review rồi mới tạo tài nguyên trên AWS.
 
@@ -33,7 +33,7 @@ Task `P4-Q01` (và `PROJECT_ROADMAP.md`) dùng **tên cũ**, nhưng NH01/NH02 b�
 | `live_sync.py` | `P4-NH01` | `backend/app/services/fixture_sync.py` | `python -m app.services.fixture_sync` | **Trước** mỗi vòng đấu |
 | `gameweek_sync.py` | `P4-NH02` | `backend/app/services/live_match_sync.py` | `python -m app.services.live_match_sync --gameweek N` | **Sau khi** trận kết thúc |
 
-> Bằng chứng từ [`docs/TODO.md`](../../docs/TODO.md): NH01 dòng 567 — *"Chạy worker: `python -m app.services.fixture_sync`… Quang cấu hình lịch ở P4-Q01"* · NH02 dòng 581 — *"Quang dùng đúng tên module này… `python -m app.services.live_match_sync --gameweek 1`"*.
+> Bằng chứng từ tài liệu nội bộ: NH01 dòng 567 — *"Chạy worker: `python -m app.services.fixture_sync`… Quang cấu hình lịch ở P4-Q01"* · NH02 dòng 581 — *"Quang dùng đúng tên module này… `python -m app.services.live_match_sync --gameweek 1`"*.
 
 ---
 

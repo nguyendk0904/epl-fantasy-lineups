@@ -3,7 +3,7 @@
 > **Task:** `P3-Q04` *(Level 1 — Low, theo `AI_GUIDELINES.md` §Risk Matrix; hạ tầng AWS liên quan đã hoàn tất ở `P3-Q01..Q03`)* · **Owner:** Quang (DevOps & AWS Lead)
 > **Branch:** `feature/P3-Q04-cloud-architecture-doc` · **Files:** `docs/COST_REPORT.md` (tài liệu này) + `docs/CLOUD_ARCHITECTURE.md`
 > **Phụ thuộc:** `P3-Q01` ✅ · `P3-Q02` ✅ · `P3-Q03` ✅ *(đã tick `[x]` trong `docs/TODO.md`)*
-> **Nguồn chuẩn:** [`PROJECT_SSOT`](PROJECT_SSOT.md) · [`PROJECT_ROADMAP`](PROJECT_ROADMAP.md) · [`TODO`](TODO.md) · [`AI_GUIDELINES`](AI_GUIDELINES.md)
+> **Nguồn chuẩn:** [`PROJECT_SSOT`](PROJECT_SSOT.md)
 > **Ngày chốt số liệu:** **10/11/2026 21:21 (GMT+7)** · **Account:** `711695043505` · **IAM user:** `quang-devops` · **Region:** `ap-southeast-1`
 
 ---

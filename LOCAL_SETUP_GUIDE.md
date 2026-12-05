@@ -4,7 +4,7 @@
 > **Task:** `P1-Q04` — *Risk Level 1 (Low)* | **Owner:** Quang (DevOps & Cloud Lead)
 > **Dành cho:** Nguyên (Frontend), Nhất (Backend), Vũ (Data & Algo) và bất kỳ ai vừa clone repo về máy mới.
 > **Mục tiêu:** Từ máy "trắng" → toàn bộ hệ thống (**Frontend + Backend + PostgreSQL**) chạy trên `localhost` trong **≤ 5 phút**. Không cần cài Python, Node.js hay PostgreSQL trên máy thật — tất cả nằm trong Docker.
-> **Nguồn chuẩn:** [`docs/PROJECT_SSOT.md`](docs/PROJECT_SSOT.md) · [`docs/PROJECT_ROADMAP.md`](docs/PROJECT_ROADMAP.md) · [`docs/TODO.md`](docs/TODO.md) · [`infra/docker-compose.yml`](infra/docker-compose.yml)
+> **Nguồn chuẩn:** [`docs/PROJECT_SSOT.md`](docs/PROJECT_SSOT.md) · [`infra/docker-compose.yml`](infra/docker-compose.yml)
 
 ---
 
@@ -50,7 +50,7 @@ MSYS_NO_PATHCONV=1 docker run --rm --network fpl-local_fpl-network \
 #    Backend Swagger UI  ->  http://localhost:8000/docs
 ```
 
-> ⚠️ **Bước 4 là bắt buộc với máy mới.** `docker compose up` chỉ khởi động 3 container; **schema database do Alembic quản lý** ([P1-V01](docs/TODO.md)) nên phải chạy migration 1 lần. Nếu bỏ qua, API sẽ trả `500 Internal Server Error` (xem [mục 6](#-6-khởi-tạo-database-lần-đầu-bắt-buộc-chỉ-1-lần) và [mục 11](#-11-xử-lý-sự-cố-troubleshooting)).
+> ⚠️ **Bước 4 là bắt buộc với máy mới.** `docker compose up` chỉ khởi động 3 container; **schema database do Alembic quản lý** nên phải chạy migration 1 lần. Nếu bỏ qua, API sẽ trả `500 Internal Server Error` (xem [mục 6](#-6-khởi-tạo-database-lần-đầu-bắt-buộc-chỉ-1-lần) và [mục 11](#-11-xử-lý-sự-cố-troubleshooting)).
 >
 > ✅ Người dùng **PowerShell** hoặc **macOS/Linux**: dùng biến thể lệnh ở [mục 6](#-6-khởi-tạo-database-lần-đầu-bắt-buộc-chỉ-1-lần).
 
@@ -148,7 +148,7 @@ epl-fantasy-lineups/
 ├── scripts/
 │   ├── seed_demo_data.py     # nạp 6 CLB / 36 cầu thủ demo (P1-Q03)
 │   └── test_local_integration.sh  # 5 check tích hợp end-to-end (P1-Q03)
-├── docs/                     # TODO.md, SSOT, Roadmap, Guidelines
+├── docs/                     # Đặc tả, kiến trúc, chi phí và kịch bản demo
 └── LOCAL_SETUP_GUIDE.md      # tài liệu này (P1-Q04)
 ```
 
@@ -548,7 +548,7 @@ docker info > docker-info.log
 - [ ] Tổng thời gian clone → chạy được: **≤ 5 phút** (không tính lần build đầu tiên).
 
 📚 **Đọc tiếp:**
-[`docs/TODO.md`](docs/TODO.md) (nhận task của bạn) · [`docs/AI_DEVELOPMENT_GUIDE.md`](docs/AI_DEVELOPMENT_GUIDE.md) (quy trình làm việc với AI) · [`docs/PROJECT_SSOT.md`](docs/PROJECT_SSOT.md) (luật FPL & API contract) · [`docs/PROJECT_ROADMAP.md`](docs/PROJECT_ROADMAP.md) (lộ trình 4 Phase).
+Xem [đặc tả dự án](docs/PROJECT_SSOT.md) để tra cứu luật FPL và hợp đồng API.
 
 ---
 
