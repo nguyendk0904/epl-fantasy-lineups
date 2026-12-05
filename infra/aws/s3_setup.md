@@ -2,7 +2,7 @@
 
 > **Task:** `P2-Q04` *(`TODO.md`: Level 3 — `AI_GUIDELINES.md` xếp hạ tầng AWS là Level 4 → xử lý như Level 4)* · **Owner:** Quang (DevOps & AWS Lead)
 > **Branch:** `feature/P2-Q04-s3-bucket-setup` · **Files:** `infra/aws/s3_setup.md` (tài liệu này) + `infra/aws/s3_bucket_policy.json` (policy + guardrails)
-> **Nguồn chuẩn:** [`PROJECT_SSOT`](../../docs/PROJECT_SSOT.md) · [`PROJECT_ROADMAP`](../../docs/PROJECT_ROADMAP.md) · [`TODO`](../../docs/TODO.md) · [`AI_GUIDELINES`](../../docs/AI_GUIDELINES.md)
+> **Nguồn chuẩn:** [`PROJECT_SSOT`](../../docs/PROJECT_SSOT.md)
 >
 > **🚦 Trạng thái 04/11/2026:** ✅ Bucket + policy **hoàn tất**, đã **kiểm chứng lại toàn bộ** trên tài khoản thật (BPA 4/4 · `IsPublic: false` · nặc danh `403` · SigV4 `200` · website hosting OFF · policy trên AWS **khớp 100 %** `PolicyDocument` trong repo). ⏳ 2 việc còn lại **thuộc `P3-Q01`**: gắn OAC vào distribution + siết `AWS:SourceAccount` → `AWS:SourceArn`. **P2-Q04 không còn đầu việc mở.**
 

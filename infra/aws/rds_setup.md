@@ -2,7 +2,7 @@
 
 > **Task:** `P2-Q01` *(Level 4)* · **Owner:** Quang (DevOps) · **Branch:** `feature/P2-Q01-aws-rds-init`
 > **Files:** `infra/aws/rds_setup.md` (tài liệu này) + `infra/aws/terraform_rds.tf` (IaC)
-> **Nguồn chuẩn:** [`PROJECT_SSOT`](../../docs/PROJECT_SSOT.md) · [`ROADMAP`](../../docs/PROJECT_ROADMAP.md) · [`TODO`](../../docs/TODO.md) · [`AI_GUIDELINES`](../../docs/AI_GUIDELINES.md)
+> **Nguồn chuẩn:** [`PROJECT_SSOT`](../../docs/PROJECT_SSOT.md)
 >
 > **🚦 Trạng thái 04/11/2026:** ✅ Instance `available` · ✅ Kết nối TLS đã kiểm chứng (`psql` + `\conninfo`) · ✅ **`P2-NH01` (Nhất) pass 100 % test** trên RDS thật · ✅ Cửa sổ public tạm đã **đóng** (DB đang private). Còn mở: drift SG (§10.1).
 
@@ -209,6 +209,6 @@ terraform apply p2q01.tfplan
 | :--- | :--- |
 | IaC | [`terraform_rds.tf`](terraform_rds.tf) |
 | Schema / API contract | [`docs/PROJECT_SSOT.md`](../../docs/PROJECT_SSOT.md) |
-| Trạng thái task | [`docs/TODO.md`](../../docs/TODO.md) — mục `P2-Q01` |
+| Trạng thái task | tài liệu nội bộ — mục `P2-Q01` |
 
 > ✍️ **Bảo trì:** đổi `instance_class`, `allocated_storage`, `multi_az`, `publicly_accessible`, `dev_cidr_blocks` = **Level 4** → review Tech Lead + cập nhật tài liệu này cùng lúc.

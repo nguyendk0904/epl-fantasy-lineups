@@ -3,7 +3,7 @@
 > **Task:** `P2-Q03` — *Risk Level 4 (Critical)* | **Owner:** Quang (DevOps & Cloud Infrastructure Lead)
 > **Git Branch:** `feature/P2-Q03-aws-budget-guard`
 > **Thư mục:** `infra/aws/` | **Files:** `budget_alert_setup.md` (tài liệu này), `budget_policy.json` (payload CLI)
-> **Nguồn chuẩn:** [`docs/PROJECT_SSOT.md`](../../docs/PROJECT_SSOT.md) · [`docs/PROJECT_ROADMAP.md`](../../docs/PROJECT_ROADMAP.md) · [`docs/TODO.md`](../../docs/TODO.md) · [`docs/AI_GUIDELINES.md`](../../docs/AI_GUIDELINES.md)
+> **Nguồn chuẩn:** [`docs/PROJECT_SSOT.md`](../../docs/PROJECT_SSOT.md)
 >
 > **Mục tiêu:** Dựng **hàng rào chi phí 2 lớp** trên tài khoản AWS `711695043505`: một **SNS topic** có email subscription của hòm thư nhóm + một **AWS Budget $1.00/month** phát cảnh báo tự động khi chi phí chạm **80% ($0.80)** và **100% ($1.00)**.
 >
@@ -773,9 +773,9 @@ aws ce get-cost-and-usage --time-period Start=2026-11-01,End=2026-12-01 \
 | :--- | :--- |
 | Payload CLI của task này | [`infra/aws/budget_policy.json`](budget_policy.json) |
 | Runbook RDS (bị chặn bởi task này) | [`infra/aws/rds_setup.md`](rds_setup.md) |
-| Trạng thái task | [`docs/TODO.md`](../../docs/TODO.md) — mục **P2-Q03** |
+| Trạng thái task | tài liệu nội bộ — mục **P2-Q03** |
 | Hợp đồng dữ liệu / tech stack | [`docs/PROJECT_SSOT.md`](../../docs/PROJECT_SSOT.md) |
-| Quy chuẩn AI & ma trận rủi ro | [`docs/AI_GUIDELINES.md`](../../docs/AI_GUIDELINES.md) |
+| Quy chuẩn AI & ma trận rủi ro | tài liệu nội bộ |
 | AWS Budgets — create-budget API | <https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/budgets-managing-costs.html> |
 | AWS Budgets notifications & SNS policy | <https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/budgets-sns-policy.html> |
 | AWS Budgets pricing (2 budget miễn phí) | <https://aws.amazon.com/aws-cost-management/aws-budgets/pricing/> |

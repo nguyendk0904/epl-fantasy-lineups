@@ -3,7 +3,7 @@
 
 > **Task:** `P3-Q04` · **Owner:** Quang (DevOps & AWS Lead) · **Branch:** `feature/P3-Q04-cloud-architecture-doc`
 > **Tài liệu đồng hành:** [`COST_REPORT.md`](COST_REPORT.md) — đối soát chi phí `$0.00` & unit economics
-> **Nguồn chuẩn:** [`PROJECT_SSOT`](PROJECT_SSOT.md) · [`PROJECT_ROADMAP`](PROJECT_ROADMAP.md) · [`TODO`](TODO.md) · [`AI_GUIDELINES`](AI_GUIDELINES.md)
+> **Nguồn chuẩn:** [`PROJECT_SSOT`](PROJECT_SSOT.md)
 > **Trạng thái số liệu:** kiểm chứng trực tiếp trên AWS ngày **10/11/2026** (read-only API) — mọi ID/ARN trong tài liệu này là **giá trị thật**, không phải mẫu.
 
 ---

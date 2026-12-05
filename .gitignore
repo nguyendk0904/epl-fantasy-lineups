@@ -65,3 +65,24 @@ override.tf.json
 *_override.tf.json
 .terraformrc
 terraform.rc
+
+# Internal project planning and AI instructions
+/.cursorrules
+/CLAUDE.md
+/TODO.md
+/docs/TODO.md
+/docs/AI_DEVELOPMENT_GUIDE.md
+/docs/AI_GUIDELINES.md
+/docs/DEV_PROMPT_TEMPLATES.md
+/docs/PROJECT_ROADMAP.md
+
+# Local diagnostics and presentation materials
+/.clineignore
+/build_log.txt
+/diag.txt
+/diag2.txt
+/diag3.txt
+/DEMO_VIDEO_SCRIPT.md
+/EPL_Fantasy_Lineups_v2.pptx
+/presentation/
+/img/

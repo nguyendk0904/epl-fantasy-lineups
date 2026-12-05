@@ -2,7 +2,7 @@
 
 > **Task:** `P3-Q01` *(Level 4 — Critical)* · **Owner:** Quang (DevOps & AWS Lead)
 > **Branch:** `feature/P3-Q01-s3-cloudfront-deploy` · **Files:** `infra/aws/cloudfront_setup.md` (tài liệu này) + `infra/aws/cloudfront_distribution.json` (config + guardrails)
-> **Nguồn chuẩn:** [`PROJECT_SSOT`](../../docs/PROJECT_SSOT.md) · [`PROJECT_ROADMAP`](../../docs/PROJECT_ROADMAP.md) · [`TODO`](../../TODO.md) · [`AI_GUIDELINES`](../../docs/AI_GUIDELINES.md)
+> **Nguồn chuẩn:** [`PROJECT_SSOT`](../../docs/PROJECT_SSOT.md)
 > **Phụ thuộc:** `P2-Q04` *(bucket `fpl-lineup-frontend-prod` + OAC `E2IX1YDEAHD87E`)* ✅ · `P2-Q03` *(Budget Alert $1.00)* ✅
 >
 > **🚦 Trạng thái 07/11/2026:** ✅ Distribution **đã tạo thật & đã deploy frontend**; HTTPS + SPA fallback + TLS/security headers đã kiểm bằng `curl` (xem §9). ✅ **Dev đã nghiệm thu bằng trình duyệt** tại https://d24f3bc3qfp5xf.cloudfront.net (frontend hiển thị, ổ khóa HTTPS hợp lệ) và đã tick `[x]` cho `P3-Q01` trong `docs/TODO.md`. ⏳ 2 việc **cố ý để mở** (cần Tech Lead quyết): siết bucket policy `AWS:SourceAccount` → `AWS:SourceArn` (D-1) và custom domain + ACM (D-2) — xem §13.2.
